@@ -20,7 +20,7 @@ news_items = {
 
 @app.route('/')
 def index():
-    name = 'Somchai'
+    name = 'Tanawat'
     time = datetime.now()
     return render_template('index.html',
                            name=name,
